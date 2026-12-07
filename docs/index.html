@@ -40,6 +40,20 @@
   @media (max-width: 760px) { .twa .num { display: none; } .twa { padding: 8px 10px; } }
   .herowa { display: inline-flex; align-items: center; gap: 8px; margin: 14px 0 0; color: #fff; text-decoration: none; font-weight: 700; }
   .herowa svg { width: 22px; height: 22px; color: #25d366; }
+  .ttg { display: inline-flex; align-items: center; gap: 8px; background: #229ed9; color: #fff; text-decoration: none; font-weight: 800; font-size: 15px; padding: 9px 14px; border-radius: 12px; white-space: nowrap; }
+  .ttg svg { width: 20px; height: 20px; }
+  .ttg:hover { filter: brightness(1.05); }
+  @media (max-width: 760px) { .ttg .lbl { display: none; } .ttg { padding: 8px 10px; } }
+  .herotg { display: inline-flex; align-items: center; gap: 8px; margin: 10px 0 0; color: #fff; text-decoration: none; font-weight: 700; }
+  .herotg svg { width: 22px; height: 22px; color: #229ed9; }
+  .btn.android { background: #3ddc84; color: #06341c; margin-inline-start: 8px; }
+  .btn.android svg { color: #06341c; }
+  @media (max-width: 520px) { .btn.android { margin: 10px 0 0; } }
+  .dla { background: #3ddc84; color: #06341c; }
+  .bar .brand { white-space: nowrap; }
+  @media (max-width: 560px) { .bar .twa, .bar .ttg { display: none; } }
+  @media (max-width: 980px) { .dl .ar, .dl .en { font-size: 13px; } }
+  @media (max-width: 760px) { .dl { padding: 8px 10px; } .dl span { display: none !important; } .dl::after { content: attr(data-s); } }
   .herowa .num { direction: ltr; unicode-bidi: isolate; text-decoration: underline; }
   .dlrow { text-align: center; margin-top: 22px; }
   @media (max-width: 520px) { .dl { font-size: 14px; padding: 8px 12px; } .bar .brand div { display: none; } .switch button { padding: 5px 9px; font-size: 13px; } .bar .right { gap: 6px; } }
@@ -224,8 +238,10 @@
   <div class="wrap">
     <a class="brand" href="./"><img src="emblem.png" alt=""><div><b>Perfect Talk</b><i>with <strong>Waleed Waley</strong></i></div></a>
     <div class="right">
-      <a class="dl" href="https://github.com/waleedwaley2/perfect-talk-updates/releases/latest/download/WaleedWaley-PerfectTalk-Setup.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a1 1 0 0 1 1 1v9.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.4l3.3 3.3V4a1 1 0 0 1 1-1Zm-7 15a1 1 0 0 1 1 1v1h12v-1a1 1 0 1 1 2 0v2a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1Z"/></svg><span class="ar">نزّل الآن</span><span class="en">Download now</span></a>
+      <a class="dl" data-s="PC" href="https://github.com/waleedwaley2/perfect-talk-updates/releases/latest/download/WaleedWaley-PerfectTalk-Setup.exe"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a1 1 0 0 1 1 1v9.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.4l3.3 3.3V4a1 1 0 0 1 1-1Zm-7 15a1 1 0 0 1 1 1v1h12v-1a1 1 0 1 1 2 0v2a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1Z"/></svg><span class="ar">حمّل الآن للكمبيوتر واللابتوب</span><span class="en">Download for PC &amp; laptop</span></a>
+      <a class="dl dla" data-s="Android" href="https://github.com/waleedwaley2/perfect-talk-updates/releases/latest/download/WaleedWaley-PerfectTalk-Android.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.2 3.3a.5.5 0 0 1 .7.1l1.2 1.8a7.6 7.6 0 0 1 5.8 0l1.2-1.8a.5.5 0 1 1 .8.6l-1.1 1.7A6.6 6.6 0 0 1 18.6 10H5.4a6.6 6.6 0 0 1 2.8-4.3L7.1 4a.5.5 0 0 1 .1-.7ZM9 7.4a.8.8 0 1 0 0 1.6.8.8 0 0 0 0-1.6Zm6 0a.8.8 0 1 0 0 1.6.8.8 0 0 0 0-1.6ZM5.4 11h13.2v7a1.5 1.5 0 0 1-1.5 1.5h-.6V22a1.2 1.2 0 1 1-2.4 0v-2.5h-4.2V22a1.2 1.2 0 1 1-2.4 0v-2.5h-.6A1.5 1.5 0 0 1 5.4 18v-7Zm-2.3 0a1.2 1.2 0 0 1 1.2 1.2v4.6a1.2 1.2 0 1 1-2.4 0v-4.6A1.2 1.2 0 0 1 3.1 11Zm17.8 0a1.2 1.2 0 0 1 1.2 1.2v4.6a1.2 1.2 0 1 1-2.4 0v-4.6a1.2 1.2 0 0 1 1.2-1.2Z"/></svg><span class="ar">حمّل الآن للأندرويد</span><span class="en">Download for Android</span></a>
       <a class="twa" href="https://wa.me/201000428273" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3Z"/></svg><span class="num">+20 100 042 8273</span></a>
+      <a class="ttg" href="https://t.me/+M_Lqvfq-sRI2YmM0" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.4 3.6 2.9 10.8c-1 .4-1 1.6 0 1.9l4.6 1.5 1.8 5.6c.2.7 1.1.9 1.6.4l2.6-2.4 4.7 3.5c.6.4 1.4.1 1.6-.6L22.9 5c.2-1-.6-1.8-1.5-1.4ZM9.8 14.6l-.5 3.5-1.2-4 9.4-6.2-7.7 6.7Z"/></svg><span class="lbl"><span class="ar">قناة تليجرام</span><span class="en">Telegram</span></span></a>
       <div class="switch" role="group" aria-label="Language"><button type="button" data-l="ar">العربية</button><button type="button" data-l="en">English</button></div>
     </div>
   </div>
@@ -250,13 +266,15 @@
     <div class="copy">
       <p class="hello"><span class="ar">اسمع. كرّر. اتكلم.</span><span class="en">Listen. Repeat. Speak.</span></p>
       <h1><span class="ar">اتكلم إنجليزي بثقة، كل يوم</span><span class="en">Speak English with confidence, every day</span></h1>
-      <p class="lead"><span class="ar">برنامج ويندوز بيسمعك وأنت بتتكلم ويصححلك: شادوينج، مدرب كلام، محادثة، قراءة بصوت عالي، كورسات محادثة من A1 لـ C1، تعليم كتابة، آيلتس كامل، الـ 4000 كلمة بقصصها، وراديو تتدرب عليه.</span><span class="en">A Windows app that listens while you speak and corrects you: shadowing, a speaking coach, conversation, reading aloud, conversation courses from A1 to C1, learning to write, the whole IELTS, the 4000 words with their stories, and radio to practise with.</span></p>
+      <p class="lead"><span class="ar">برنامج لويندوز وأندرويد بيسمعك وأنت بتتكلم ويصححلك: شادوينج، مدرب كلام، محادثة، قراءة بصوت عالي، كورسات محادثة من A1 لـ C1، تعليم كتابة، آيلتس كامل، الـ 4000 كلمة بقصصها، وراديو تتدرب عليه.</span><span class="en">An app for Windows and Android that listens while you speak and corrects you: shadowing, a speaking coach, conversation, reading aloud, conversation courses from A1 to C1, learning to write, the whole IELTS, the 4000 words with their stories, and radio to practise with.</span></p>
       <a class="btn" href="https://github.com/waleedwaley2/perfect-talk-updates/releases/latest/download/WaleedWaley-PerfectTalk-Setup.exe">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a1 1 0 0 1 1 1v9.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.4l3.3 3.3V4a1 1 0 0 1 1-1Zm-7 15a1 1 0 0 1 1 1v1h12v-1a1 1 0 1 1 2 0v2a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1Z"/></svg>
         <span class="ar">نزّل لويندوز – أول 5 أيام مجانًا</span><span class="en">Download for Windows – 5 days free</span></a>
+      <a class="btn android" href="https://github.com/waleedwaley2/perfect-talk-updates/releases/latest/download/WaleedWaley-PerfectTalk-Android.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.2 3.3a.5.5 0 0 1 .7.1l1.2 1.8a7.6 7.6 0 0 1 5.8 0l1.2-1.8a.5.5 0 1 1 .8.6l-1.1 1.7A6.6 6.6 0 0 1 18.6 10H5.4a6.6 6.6 0 0 1 2.8-4.3L7.1 4a.5.5 0 0 1 .1-.7ZM9 7.4a.8.8 0 1 0 0 1.6.8.8 0 0 0 0-1.6Zm6 0a.8.8 0 1 0 0 1.6.8.8 0 0 0 0-1.6ZM5.4 11h13.2v7a1.5 1.5 0 0 1-1.5 1.5h-.6V22a1.2 1.2 0 1 1-2.4 0v-2.5h-4.2V22a1.2 1.2 0 1 1-2.4 0v-2.5h-.6A1.5 1.5 0 0 1 5.4 18v-7Zm-2.3 0a1.2 1.2 0 0 1 1.2 1.2v4.6a1.2 1.2 0 1 1-2.4 0v-4.6A1.2 1.2 0 0 1 3.1 11Zm17.8 0a1.2 1.2 0 0 1 1.2 1.2v4.6a1.2 1.2 0 1 1-2.4 0v-4.6a1.2 1.2 0 0 1 1.2-1.2Z"/></svg><span class="ar">نزّل لأندرويد</span><span class="en">Download for Android</span></a>
       <a class="ghost" href="#install"><span class="ar">إزاي أسطّبه؟</span><span class="en">How to install</span></a>
       <div class="meta" id="ver"></div>
       <div><a class="herowa" href="https://wa.me/201000428273" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.5 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3Z"/></svg><span class="ar">أي سؤال؟ كلّمنا على واتساب</span><span class="en">Any question? Message us on WhatsApp</span> <span class="num">+20 100 042 8273</span></a></div>
+      <div><a class="herotg" href="https://t.me/+M_Lqvfq-sRI2YmM0" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.4 3.6 2.9 10.8c-1 .4-1 1.6 0 1.9l4.6 1.5 1.8 5.6c.2.7 1.1.9 1.6.4l2.6-2.4 4.7 3.5c.6.4 1.4.1 1.6-.6L22.9 5c.2-1-.6-1.8-1.5-1.4ZM9.8 14.6l-.5 3.5-1.2-4 9.4-6.2-7.7 6.7Z"/></svg><span class="ar">انضم لقناتنا على تليجرام: الجديد والتحديثات أول بأول</span><span class="en">Join our Telegram channel for news and updates</span></a></div>
     </div>
   </div>
 
@@ -378,6 +396,15 @@
   <section id="phone">
     <div class="head"><h2><span class="ar">على موبايلك كمان</span><span class="en">On your phone too</span></h2></div>
     <p><span class="ar">نفس Perfect Talk على أندرويد: نفس الشخصيات والكوتش والشادوينج والآيلتس، وتدريبك محفوظ على الموبايل.</span><span class="en">The same Perfect Talk on Android: the same characters, coach, shadowing and IELTS, with your practice kept on the phone.</span></p>
+    <div class="dlrow" style="margin:6px 0 18px"><a class="btn android" style="margin:0" href="https://github.com/waleedwaley2/perfect-talk-updates/releases/latest/download/WaleedWaley-PerfectTalk-Android.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.2 3.3a.5.5 0 0 1 .7.1l1.2 1.8a7.6 7.6 0 0 1 5.8 0l1.2-1.8a.5.5 0 1 1 .8.6l-1.1 1.7A6.6 6.6 0 0 1 18.6 10H5.4a6.6 6.6 0 0 1 2.8-4.3L7.1 4a.5.5 0 0 1 .1-.7ZM9 7.4a.8.8 0 1 0 0 1.6.8.8 0 0 0 0-1.6Zm6 0a.8.8 0 1 0 0 1.6.8.8 0 0 0 0-1.6ZM5.4 11h13.2v7a1.5 1.5 0 0 1-1.5 1.5h-.6V22a1.2 1.2 0 1 1-2.4 0v-2.5h-4.2V22a1.2 1.2 0 1 1-2.4 0v-2.5h-.6A1.5 1.5 0 0 1 5.4 18v-7Zm-2.3 0a1.2 1.2 0 0 1 1.2 1.2v4.6a1.2 1.2 0 1 1-2.4 0v-4.6A1.2 1.2 0 0 1 3.1 11Zm17.8 0a1.2 1.2 0 0 1 1.2 1.2v4.6a1.2 1.2 0 1 1-2.4 0v-4.6a1.2 1.2 0 0 1 1.2-1.2Z"/></svg><span class="ar">نزّل لأندرويد – أول 5 أيام مجانًا</span><span class="en">Download for Android – 5 days free</span></a></div>
+    <div class="install">
+      <div class="st"><div class="n">1</div><h3><span class="ar">نزّل من الموبايل</span><span class="en">Download on the phone</span></h3>
+        <p><span class="ar">افتح الصفحة دي من موبايلك واضغط "نزّل لأندرويد". هينزل ملف APK.</span><span class="en">Open this page on your phone and press "Download for Android". An APK file is saved.</span></p></div>
+      <div class="st"><div class="n">2</div><h3><span class="ar">افتح الملف</span><span class="en">Open it</span></h3>
+        <p><span class="ar">افتحه من الإشعارات أو التنزيلات. لو الموبايل سأل: اختار الإعدادات، وفعّل "السماح من المصدر ده"، وارجع واضغط تثبيت.</span><span class="en">Open it from the notifications or Downloads. If the phone asks, choose Settings, turn on "Allow from this source", go back and press Install.</span></p></div>
+      <div class="st"><div class="n">3</div><h3><span class="ar">اعمل حسابك</span><span class="en">Create your account</span></h3>
+        <p><span class="ar">افتح Perfect Talk واعمل حساب بإيميلك. الاشتراك من جوه البرنامج: بالكارت أو فودافون كاش أو واتساب. والتحديثات بتوصلك جوه البرنامج.</span><span class="en">Open Perfect Talk and create an account with your email. Subscribe inside the app: card, Vodafone Cash or WhatsApp. Updates are announced inside the app.</span></p></div>
+    </div>
     <div class="phones">
       <figure><img src="phone/pt_phone_home.webp" width="540" height="1073" loading="lazy" alt="Home and your character · Perfect Talk on Android"><figcaption><span class="ar">الرئيسية وشخصيتك</span><span class="en">Home and your character</span></figcaption></figure>
       <figure><img src="phone/pt_phone_choices.webp" width="540" height="1073" loading="lazy" alt="Choose your level and character · Perfect Talk on Android"><figcaption><span class="ar">اختار مستواك وشخصيتك</span><span class="en">Choose your level and character</span></figcaption></figure>
@@ -444,6 +471,7 @@
       <div class="head" style="margin-top:20px"><h2><span class="ar">الدعم</span><span class="en">Support</span></h2></div>
       <p><span class="ar">من جوه البرنامج: من قايمة صورتك اختار "تواصل معنا". أو كلّمنا على واتساب:</span><span class="en">Inside the app: choose "Contact us" from your photo menu. Or message us on WhatsApp:</span></p>
       <a class="wa" href="https://wa.me/201000428273" target="_blank" rel="noopener">WhatsApp · <span class="ar">وليد والي</span><span class="en">Waleed Waley</span></a>
+      <a class="wa" style="background:#229ed9" href="https://t.me/+M_Lqvfq-sRI2YmM0" target="_blank" rel="noopener">Telegram · <span class="ar">انضم للقناة</span><span class="en">Join our channel</span></a>
     </div>
     <div class="qr"><div id="qr"></div><span class="ar">صوّر الكود للتحميل</span><span class="en">Scan to download</span></div>
   </section>
