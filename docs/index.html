@@ -182,6 +182,14 @@
   .tp:nth-child(even) { grid-template-columns: 1.5fr 1fr; }
   .tp.nopic:nth-child(even) { grid-template-columns: 1fr; }
   .ti { display: grid; gap: 12px; min-width: 0; }
+  .mgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .mgrid .tshot { border: 0; }
+  .mgrid img.mphone { display: none !important; }
+  @media (max-width: 760px) {
+    .mgrid { grid-template-columns: 1fr 1fr; gap: 10px; }
+    .mgrid img.mcomputer { display: none !important; }
+    html[lang="ar"] .mgrid img.ar.mphone, html[lang="en"] .mgrid img.en.mphone { display: block !important; }
+  }
   .tshot { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); box-shadow: 0 10px 26px rgba(20,30,80,.12); cursor: zoom-in; }
   img.ar.tshot { display: block; }
   html[lang="en"] img.ar.tshot { display: none; }
@@ -288,6 +296,14 @@
       <div><a class="herotg" href="https://t.me/+M_Lqvfq-sRI2YmM0" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.4 3.6 2.9 10.8c-1 .4-1 1.6 0 1.9l4.6 1.5 1.8 5.6c.2.7 1.1.9 1.6.4l2.6-2.4 4.7 3.5c.6.4 1.4.1 1.6-.6L22.9 5c.2-1-.6-1.8-1.5-1.4ZM9.8 14.6l-.5 3.5-1.2-4 9.4-6.2-7.7 6.7Z"/></svg><span class="ar">انضم لقناتنا على تليجرام: الجديد والتحديثات أول بأول</span><span class="en">Join our Telegram channel for news and updates</span></a></div>
     </div>
   </div>
+
+  <section id="look">
+    <div class="head"><h2><span class="ar">شوف البرنامج من جوه</span><span class="en">See the app from inside</span></h2></div>
+    <p><span class="ar">صور حقيقية من Perfect Talk، وعلى كل واحدة شرح قصير. دوس على أي صورة تكبّرها.</span><span class="en">Real pictures from Perfect Talk, each with a short explanation. Tap any picture to enlarge it.</span></p>
+    <!-- mockups -->
+<div class="mgrid"><img class="ar tshot mcomputer" src="mock/computer/01_home_ar.webp" width="1280" height="720" loading="lazy" alt="Perfect Talk"><img class="en tshot mcomputer" src="mock/computer/01_home_en.webp" width="1280" height="720" loading="lazy" alt="Perfect Talk"><img class="ar tshot mcomputer" src="mock/computer/02_talk_topic_ar.webp" width="1280" height="720" loading="lazy" alt="Perfect Talk"><img class="en tshot mcomputer" src="mock/computer/02_talk_topic_en.webp" width="1280" height="720" loading="lazy" alt="Perfect Talk"><img class="ar tshot mcomputer" src="mock/computer/03_shadow_track_ar.webp" width="1280" height="720" loading="lazy" alt="Perfect Talk"><img class="en tshot mcomputer" src="mock/computer/03_shadow_track_en.webp" width="1280" height="720" loading="lazy" alt="Perfect Talk"><img class="ar tshot mcomputer" src="mock/computer/04_prodev_lesson_ar.webp" width="1280" height="720" loading="lazy" alt="Perfect Talk"><img class="en tshot mcomputer" src="mock/computer/04_prodev_lesson_en.webp" width="1280" height="720" loading="lazy" alt="Perfect Talk"><img class="ar tshot mcomputer" src="mock/computer/05_ielts_books_ar.webp" width="1280" height="720" loading="lazy" alt="Perfect Talk"><img class="en tshot mcomputer" src="mock/computer/05_ielts_books_en.webp" width="1280" height="720" loading="lazy" alt="Perfect Talk"><img class="ar tshot mcomputer" src="mock/computer/06_kids_ar.webp" width="1280" height="720" loading="lazy" alt="Perfect Talk"><img class="en tshot mcomputer" src="mock/computer/06_kids_en.webp" width="1280" height="720" loading="lazy" alt="Perfect Talk"><img class="ar tshot mphone" src="mock/phone/01_home_ar.webp" width="720" height="900" loading="lazy" alt="Perfect Talk"><img class="en tshot mphone" src="mock/phone/01_home_en.webp" width="720" height="900" loading="lazy" alt="Perfect Talk"><img class="ar tshot mphone" src="mock/phone/02_talk_topic_ar.webp" width="720" height="900" loading="lazy" alt="Perfect Talk"><img class="en tshot mphone" src="mock/phone/02_talk_topic_en.webp" width="720" height="900" loading="lazy" alt="Perfect Talk"><img class="ar tshot mphone" src="mock/phone/03_coach_ar.webp" width="720" height="900" loading="lazy" alt="Perfect Talk"><img class="en tshot mphone" src="mock/phone/03_coach_en.webp" width="720" height="900" loading="lazy" alt="Perfect Talk"><img class="ar tshot mphone" src="mock/phone/04_prodev_lesson_ar.webp" width="720" height="900" loading="lazy" alt="Perfect Talk"><img class="en tshot mphone" src="mock/phone/04_prodev_lesson_en.webp" width="720" height="900" loading="lazy" alt="Perfect Talk"><img class="ar tshot mphone" src="mock/phone/05_ielts_books_ar.webp" width="720" height="900" loading="lazy" alt="Perfect Talk"><img class="en tshot mphone" src="mock/phone/05_ielts_books_en.webp" width="720" height="900" loading="lazy" alt="Perfect Talk"><img class="ar tshot mphone" src="mock/phone/06_kids_ar.webp" width="720" height="900" loading="lazy" alt="Perfect Talk"><img class="en tshot mphone" src="mock/phone/06_kids_en.webp" width="720" height="900" loading="lazy" alt="Perfect Talk"><img class="ar tshot mphone" src="mock/phone/07_accent_chapter_ar.webp" width="720" height="900" loading="lazy" alt="Perfect Talk"><img class="en tshot mphone" src="mock/phone/07_accent_chapter_en.webp" width="720" height="900" loading="lazy" alt="Perfect Talk"></div>
+<!-- /mockups -->
+  </section>
 
   <section id="phone">
     <div class="head"><h2><span class="ar">على موبايلك أندرويد</span><span class="en">On your Android phone</span></h2></div>
