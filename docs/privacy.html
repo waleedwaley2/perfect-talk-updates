@@ -35,9 +35,9 @@
 
 <article id="en">
   <h1>Privacy policy</h1>
-  <p class="date">Perfect Talk for Windows and Android · effective 5 December 2026</p>
+  <p class="date">Perfect Talk for Windows and Android · effective 25 December 2026</p>
   <p>Perfect Talk helps you practise speaking English. This page says what the app sends, where it goes and what stays on
-    your device. We do not show ads, we do not sell or share your data for advertising, and we do not track you across other apps or websites.</p>
+    your device. Perfect Talk is made and run by Waleed Waley (the developer, "we"). We do not show ads, we do not sell or share your data for advertising, and we do not track you across other apps or websites.</p>
 
   <h2>What stays on your device</h2>
   <ul>
@@ -47,31 +47,44 @@
 
   <h2>What the app sends, and why</h2>
   <ul>
-    <li><b>Your account and licence:</b> the name and email you type when you sign up, a device code made by the app,
-      the app version and your plan (trial, monthly, yearly or lifetime) are kept in the developer's licence sheet (Google Sheets)
-      to run your free trial and your subscription.</li>
-    <li><b>Speaking practice:</b> when you speak in an exercise, the recording is sent to the app's AI service (run on Cloudflare),
-      which passes it to a speech-to-text service (Groq or Cloudflare Workers AI) to write down what you said, and the text to an AI
-      service (Groq or Google Gemini) for feedback. They are used to answer you and are not kept by us. The service keeps only a
-      count of requests per device per day, for daily limits.</li>
+    <li><b>Your account and licence:</b> your email, your username, your password and the name on your account, a device code made by the app,
+      the app version, and your plan with its dates are kept in the developer's licence sheet (Google Sheets and Google Apps Script).
+      They sign you in on your phone, your computer and the website, and run your free trial and your subscription. If you sign in with
+      Google, we receive only your name and email from Google.</li>
+    <li><b>Speaking and writing practice:</b> when you speak in an exercise, the recording is sent to the app's AI service (run on Cloudflare),
+      which passes it to a speech-to-text service (Groq or Cloudflare Workers AI) to write down what you said. That text, and what you write
+      for the coach, goes to an AI service (Groq, OpenRouter, Mistral, Google Gemini or Cloudflare Workers AI) for the answer and the
+      feedback. We do not keep your recordings or conversations. The service counts requests per device per day, for daily limits.</li>
+    <li><b>Reports about AI answers:</b> when you press the flag on an answer of the AI and send the report, that answer and your note are sent to
+      the developer to be checked.</li>
+    <li><b>Stories you share:</b> a story you choose to send to the shared library is kept on our Cloudflare service and shown to other
+      learners only after the developer approves it.</li>
     <li><b>Voices:</b> sentences read aloud are sent as text to Microsoft's online voice service.</li>
     <li><b>Videos:</b> lesson videos are played from YouTube, under Google's privacy policy.</li>
     <li><b>Support and error reports:</b> what you write in a support request is sent to the developer. An error report says what
-      went wrong in the app and contains no personal data.</li>
-    <li><b>Purchases:</b> on Android, Google Play takes the payment. We receive only the purchase confirmation (product and dates),
-      never your card details.</li>
+      went wrong in the app; it is sent with your email so we can answer you, and never holds what you typed or said in your practice.</li>
+    <li><b>Purchases:</b> in the app from Google Play, Google takes the payment. We receive the purchase token, the product and its dates, and
+      check them with Google to turn your plan on. On the website and in the versions downloaded from it, the payment company (Kashier) takes
+      the payment, and we keep the invoice: your email, the plan, the amount and the date. We never see your card details.</li>
   </ul>
 
   <h2>Microphone</h2>
   <p>The app uses the microphone only while you press a button to speak or record. It does not listen in the background.</p>
 
   <h2>Children</h2>
-  <p>The kids' section is meant to be used with a parent or teacher. Children's profiles stay on the device; the app does not
-    send a child's name or recordings to us.</p>
+  <p>Perfect Talk on Google Play is for people aged 13 and over and has no children's section. The kids' section of the other versions is meant to be
+    used with a parent or teacher: children's profiles stay on the device, and the app does not send us a child's name. If you think a
+    child gave us personal data, write to us and we delete it.</p>
 
-  <h2>Keeping and deleting your data</h2>
-  <p>Uninstalling the app removes everything kept on the device. To have your account record removed from the licence sheet,
-    write to us (below); we delete it within 30 days. A subscription bought on Google Play is managed and cancelled in Google Play.</p>
+  <h2 id="delete">Keeping and deleting your data</h2>
+  <p>We keep your account for as long as you have it. You can delete it at any time:</p>
+  <ul>
+    <li><b>In the Android app:</b> Settings, then Account, then <b>Delete my account</b>.</li>
+    <li><b>Without the app:</b> <a href="delete-account.html">ask us to delete it</a>. We do it within 30 days.</li>
+  </ul>
+  <p>This deletes your name, email, username and password, your sign-ins, trial, subscription and support messages. We keep only invoices
+    and payment records, where the law asks for them. Removing the app deletes everything it kept on the device. A subscription bought on
+    Google Play is cancelled in Google Play.</p>
 
   <h2>Security</h2>
   <p>Everything the app sends goes over encrypted connections (HTTPS).</p>
@@ -84,7 +97,7 @@
 
 <article id="ar" dir="rtl" lang="ar">
   <h1>سياسة الخصوصية</h1>
-  <p class="date">Perfect Talk على ويندوز وأندرويد · سارية من 5 ديسمبر 2026</p>
+  <p class="date">Perfect Talk على ويندوز وأندرويد · سارية من 25 ديسمبر 2026</p>
   <p>Perfect Talk بيساعدك تتدرّب على الكلام بالإنجليزي. الصفحة دي بتقول البرنامج بيبعت إيه، وبيروح فين، وإيه اللي بيفضل على جهازك.
     مفيش إعلانات، ومش بنبيع بياناتك ولا بنشاركها للإعلانات، ومش بنتابعك في تطبيقات أو مواقع تانية.</p>
 
@@ -96,26 +109,38 @@
 
   <h2>اللي البرنامج بيبعته، وليه</h2>
   <ul>
-    <li><b>حسابك واشتراكك:</b> الاسم والإيميل اللي بتكتبهم وانت بتسجّل، وكود للجهاز بيعمله البرنامج، ورقم النسخة، وخطتك
-      (تجربة أو شهري أو سنوي أو مدى الحياة) بيتحفظوا في شيت الترخيص بتاع المطوّر (Google Sheets) عشان التجربة المجانية والاشتراك.</li>
-    <li><b>تدريب الكلام:</b> لما تتكلم في تمرين، التسجيل بيروح لخدمة الذكاء الاصطناعي بتاعة البرنامج (على Cloudflare)، وهي بتبعته لخدمة
-      تحويل الكلام لنص (Groq أو Cloudflare Workers AI) عشان تكتب اللي قلته، والنص لخدمة ذكاء اصطناعي (Groq أو Google Gemini) عشان
-      الملاحظات. بيتستخدموا عشان الرد عليك ومش بنحتفظ بيهم. الخدمة بتحتفظ بس بعدد الطلبات لكل جهاز في اليوم عشان الحد اليومي.</li>
+    <li><b>حسابك واشتراكك:</b> إيميلك واسم المستخدم وكلمة السر والاسم اللي على حسابك، وكود للجهاز بيعمله البرنامج، ورقم النسخة، وخطتك
+      وتواريخها بيتحفظوا في شيت الترخيص بتاع المطوّر (Google Sheets و Google Apps Script). بنستخدمهم عشان تدخل من الموبايل والكمبيوتر
+      والموقع، وعشان التجربة المجانية والاشتراك. ولو دخلت بحساب جوجل، بيوصلنا من جوجل اسمك وإيميلك بس.</li>
+    <li><b>تدريب الكلام والكتابة:</b> لما تتكلم في تمرين، التسجيل بيروح لخدمة الذكاء الاصطناعي بتاعة البرنامج (على Cloudflare)، وهي بتبعته
+      لخدمة تحويل الكلام لنص (Groq أو Cloudflare Workers AI) عشان تكتب اللي قلته. النص ده، واللي بتكتبه للمدرب، بيروحوا لخدمة ذكاء اصطناعي
+      (Groq أو OpenRouter أو Mistral أو Google Gemini أو Cloudflare Workers AI) عشان الرد والملاحظات. إحنا مش بنحتفظ بتسجيلاتك ولا
+      محادثاتك. الخدمة بتعدّ الطلبات لكل جهاز في اليوم عشان الحد اليومي.</li>
+    <li><b>البلاغات عن ردود الذكاء الاصطناعي:</b> لما تدوس على العلم اللي على رد وتبعت البلاغ، الرد ده وملاحظتك بيوصلوا للمطوّر عشان يراجعهم.</li>
+    <li><b>القصص اللي بتشاركها:</b> القصة اللي تختار تبعتها للمكتبة المشتركة بتتحفظ على خدمتنا في Cloudflare، ومش بتظهر لحد غير بعد موافقة المطوّر.</li>
     <li><b>الأصوات:</b> الجمل اللي بتتقري بصوت عالي بتروح كنص لخدمة الأصوات بتاعة مايكروسوفت.</li>
     <li><b>الفيديوهات:</b> فيديوهات الدروس بتشتغل من يوتيوب، وبتخضع لسياسة خصوصية جوجل.</li>
-    <li><b>الدعم وتقارير الأخطاء:</b> اللي بتكتبه في طلب الدعم بيوصل للمطوّر. تقرير الأخطاء بيقول إيه اللي حصل في البرنامج ومفيهوش بيانات شخصية.</li>
-    <li><b>الشراء:</b> على أندرويد، Google Play هو اللي بياخد الفلوس. إحنا بيوصلنا تأكيد الشراء بس (المنتج والتواريخ)، عمرنا ما بنشوف بيانات الكارت.</li>
+    <li><b>الدعم وتقارير الأخطاء:</b> اللي بتكتبه في طلب الدعم بيوصل للمطوّر. تقرير الأخطاء بيقول إيه اللي حصل في البرنامج، وبيتبعت معاه إيميلك عشان نرد عليك، ومفيهوش اللي كتبته أو قلته في تدريبك.</li>
+    <li><b>الشراء:</b> في نسخة Google Play، جوجل هي اللي بتاخد الفلوس. بيوصلنا كود الشراء والمنتج والتواريخ، وبنتأكد منهم مع جوجل عشان نشغّل خطتك.
+      وعلى الموقع والنسخ اللي بتنزل منه، شركة الدفع (Kashier) هي اللي بتاخد الفلوس، وإحنا بنحتفظ بالفاتورة: إيميلك والخطة والمبلغ والتاريخ.
+      عمرنا ما بنشوف بيانات الكارت.</li>
   </ul>
 
   <h2>المايك</h2>
   <p>البرنامج بيستخدم المايك بس وانت دايس على زرار الكلام أو التسجيل. مش بيسمع في الخلفية.</p>
 
   <h2>الأطفال</h2>
-  <p>قسم الأطفال معمول يتستخدم مع ولي أمر أو مدرّس. ملفات الأطفال بتفضل على الجهاز، والبرنامج مش بيبعتلنا اسم الطفل ولا تسجيلاته.</p>
+  <p>نسخة Google Play لسن 13 سنة وأكتر ومفيهاش قسم أطفال. قسم الأطفال في النسخ التانية معمول يتستخدم مع ولي أمر أو مدرّس: ملفات الأطفال
+    بتفضل على الجهاز، والبرنامج مش بيبعتلنا اسم الطفل. ولو شايف إن طفل ادّانا بيانات شخصية، ابعتلنا ونمسحها.</p>
 
-  <h2>الاحتفاظ بالبيانات ومسحها</h2>
-  <p>لما تمسح البرنامج كل اللي على الجهاز بيتمسح. ولو عايز نمسح بيانات حسابك من شيت الترخيص ابعتلنا (تحت)، وبنمسحها خلال 30 يوم.
-    الاشتراك اللي اتشترى من Google Play بيتدار ويتلغي من Google Play.</p>
+  <h2 id="delete-ar">الاحتفاظ بالبيانات ومسحها</h2>
+  <p>بنحتفظ بحسابك طول ما هو موجود، وتقدر تمسحه في أي وقت:</p>
+  <ul>
+    <li><b>من تطبيق أندرويد:</b> الإعدادات، وبعدها الحساب، وبعدها <b>احذف حسابي</b>.</li>
+    <li><b>من غير التطبيق:</b> <a href="delete-account.html#ar">اطلب مننا نمسحه</a>، وبنعمل كده خلال 30 يوم.</li>
+  </ul>
+  <p>ده بيمسح اسمك وإيميلك واسم المستخدم وكلمة السر، وتسجيلات الدخول والتجربة والاشتراك ورسايل الدعم. بنحتفظ بس بالفواتير وسجلات الدفع اللي
+    القانون بيطلبها. ولما تشيل البرنامج، كل اللي على الجهاز بيتمسح. الاشتراك اللي اتشترى من Google Play بيتلغي من Google Play.</p>
 
   <h2>الأمان</h2>
   <p>كل اللي البرنامج بيبعته بيروح على اتصال مشفّر (HTTPS).</p>
